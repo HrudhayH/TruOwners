@@ -14,7 +14,7 @@ const connectDB = async () => {
     const conn = await mongoose.connect(MONGO_URI);
 
     // Log a success message to the console
-    console.log("MongoDB Connected...");
+    console.log("MongoDB successfully Connected...");
   } catch (err) {
     // Log an error message to the console
     console.error("MongoDB Connection Error:", err);
